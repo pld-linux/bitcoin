@@ -1,0 +1,20 @@
+--- bitcoin-27.0/src/chainparamsbase.h.orig	2024-04-15 18:28:32.000000000 +0200
++++ bitcoin-27.0/src/chainparamsbase.h	2026-12-10 19:58:57.130243952 +0100
+@@ -8,6 +8,7 @@
+ #include <util/chaintype.h>
+ 
+ #include <memory>
++#include <cstdint>
+ #include <string>
+ 
+ class ArgsManager;
+--- bitcoin-27.0/src/node/interface_ui.h.orig	2024-04-15 18:28:32.000000000 +0200
++++ bitcoin-27.0/src/node/interface_ui.h	2026-12-10 21:34:40.925094047 +0100
+@@ -8,6 +8,7 @@
+ 
+ #include <functional>
+ #include <memory>
++#include <cstdint>
+ #include <string>
+ 
+ class CBlockIndex;

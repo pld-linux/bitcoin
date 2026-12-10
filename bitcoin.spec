@@ -15,6 +15,7 @@ Group:		X11/Applications
 Source0:	https://bitcoin.org/bin/bitcoin-core-%{version}/bitcoin-%{version}.tar.gz
 # Source0-md5:	0850dc36e811ad780123f12083974a5f
 Patch0:		%{name}-miniupnpc.patch
+Patch1:		includes.patch
 URL:		https://bitcoin.org/
 BuildRequires:	Qt5Core-devel >= 5.0
 BuildRequires:	Qt5DBus-devel >= 5.0
@@ -99,6 +100,7 @@ Portfel na bitcoiny oparty na Qt.
 %prep
 %setup -q
 %patch -P0 -p1
+%patch -P1 -p1
 
 %build
 %{__libtoolize}
@@ -148,7 +150,7 @@ rm -rf $RPM_BUILD_ROOT
 
 %files
 %defattr(644,root,root,755)
-%doc COPYING doc/*.txt 
+%doc COPYING doc/*.txt
 %attr(755,root,root) %{_bindir}/bitcoin-cli
 %attr(755,root,root) %{_bindir}/bitcoin-tx
 %attr(755,root,root) %{_bindir}/bitcoin-util
